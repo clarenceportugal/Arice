@@ -19,7 +19,7 @@ class DefaultFirebaseOptions {
     if (kIsWeb) {
       throw UnsupportedError(
         'DefaultFirebaseOptions have not been configured for web - '
-        'you can reconfigure this by running the FlutterFire CLI again.',
+        'you reconfigure this by running the FlutterFire CLI again.',
       );
     }
     switch (defaultTargetPlatform) {
@@ -30,17 +30,17 @@ class DefaultFirebaseOptions {
       case TargetPlatform.macOS:
         throw UnsupportedError(
           'DefaultFirebaseOptions have not been configured for macos - '
-          'you can reconfigure this by running the FlutterFire CLI again.',
+          'you may reconfigure this by running the FlutterFire CLI again.',
         );
       case TargetPlatform.windows:
         throw UnsupportedError(
           'DefaultFirebaseOptions have not been configured for windows - '
-          'you can reconfigure this by running the FlutterFire CLI again.',
+          'you may reconfigure this by running the FlutterFire CLI again.',
         );
       case TargetPlatform.linux:
         throw UnsupportedError(
           'DefaultFirebaseOptions have not been configured for linux - '
-          'you can reconfigure this by running the FlutterFire CLI again.',
+          'you may reconfigure this by running the FlutterFire CLI again.',
         );
       default:
         throw UnsupportedError(
@@ -50,21 +50,22 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyD9CpbdT3amBI_ve6NzN5gtGls6W4visvg',
-    appId: '1:954445339190:android:219a8af37c59dde1475697',
-    messagingSenderId: '954445339190',
-    projectId: 'arise-7f678',
-    databaseURL: 'https://arise-7f678-default-rtdb.asia-southeast1.firebasedatabase.app',
-    storageBucket: 'arise-7f678.firebasestorage.app',
+    apiKey: 'YOUR_ANDROID_API_KEY_HERE',
+    appId: 'YOUR_ANDROID_APP_ID_HERE',
+    messagingSenderId: 'YOUR_MESSAGING_SENDER_ID_HERE',
+    projectId: 'YOUR_PROJECT_ID_HERE',
+    databaseURL: 'YOUR_DATABASE_URL_HERE',
+    storageBucket: 'YOUR_STORAGE_BUCKET_HERE',
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyAYTSKwVmND3pWp8Blj6dm1_Vaw1WtU2DE',
-    appId: '1:954445339190:ios:09de5a02d4ffa67c475697',
-    messagingSenderId: '954445339190',
-    projectId: 'arise-7f678',
-    databaseURL: 'https://arise-7f678-default-rtdb.asia-southeast1.firebasedatabase.app',
-    storageBucket: 'arise-7f678.firebasestorage.app',
-    iosBundleId: 'com.example.arice',
+    apiKey: 'YOUR_IOS_API_KEY_HERE',
+    appId: 'YOUR_IOS_APP_ID_HERE',
+    messagingSenderId: 'YOUR_MESSAGING_SENDER_ID_HERE',
+    projectId: 'YOUR_PROJECT_ID_HERE',
+    databaseURL: 'YOUR_DATABASE_URL_HERE',
+    storageBucket: 'YOUR_STORAGE_BUCKET_HERE',
+    iosBundleId: 'YOUR_IOS_BUNDLE_ID_HERE',
   );
 }
+

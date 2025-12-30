@@ -51,6 +51,7 @@ app.*.map.json
 APP_DETAILS.md
 android/local.properties
 ios/Runner/GoogleService-Info.plist
+lib/firebase_options.dart
 .env
 .env.local
 *.key
